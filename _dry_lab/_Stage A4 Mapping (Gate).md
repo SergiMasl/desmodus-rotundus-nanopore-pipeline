@@ -1,6 +1,6 @@
 #Lab Notebook Entry — 2026-11-28 — Stage A4: Mapping
 
-##4.1 Goal
+## 4.1 Goal
 
 ## Report:
 
