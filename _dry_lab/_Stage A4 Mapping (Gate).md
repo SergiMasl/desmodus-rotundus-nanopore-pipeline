@@ -148,25 +148,17 @@ cd ~/batspleen/d_rotundus_ref
 GTF=GCF_022682495.2_HLdesRot8A.1_genomic.gtf
 
 #1. What features does this .gtf contain
-
 grep -v '^#' $GTF | cut -f3 | sort | uniq -c | sort -nr
 
 #2. Immunoglobulin gene info: chromosome, start, end, strand, ID, biotype, description
 
 awk -F'\t' '$3=="gene" && tolower($9) ~ /immunoglobulin/' $GTF | awk -F'\t' '{
-
   match($9,/gene_id "[^"]*"/);      id=substr($9,RSTART+9,RLENGTH-10);
-  
   match($9,/description "[^"]*"/);  d=substr($9,RSTART+13,RLENGTH-14);
-  
   match($9,/gene_biotype "[^"]*"/); b=substr($9,RSTART+14,RLENGTH-15);
-  
   print $1"\t"$4"\t"$5"\t"$7"\t"id"\t"b"\t"d}' | sort -k1,1 -k2,2n > ~/batspleen/gate4_run/ig_genes.tsv
-
 wc -l ~/batspleen/gate4_run/ig_genes.tsv
-
 cut -f1 ~/batspleen/gate4_run/ig_genes.tsv | sort | uniq -c     #how many in a chromosome
-
 head -n 30 ~/batspleen/gate4_run/ig_genes.tsv
 
 
