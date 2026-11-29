@@ -30,10 +30,10 @@ set -eo pipefail
 
 module load seqkit minimap2 samtools 2>/dev/null || true
 
-REF=~ /batspleen/d_rotundus_ref/GCF_022682495.2_HLdesRot8A.1_genomic.fna #REMOVE SPACE FROM THE TILDE. MARKDOWN KEEPS CROSSING THIS SECTION OUT. 
-B=~/batspleen/gate2_run/fastq_by_bin
-OUT=~/batspleen/gate4_run
-
+REF=~ /batspleen/d_rotundus_ref/GCF_022682495.2_HLdesRot8A.1_genomic.fna 
+B=~ /batspleen/gate2_run/fastq_by_bin
+OUT=~ /batspleen/gate4_run
+#REMOVE SPACE FROM THE TILDE FOR A WORKING SCRIPT. MARKDOWN KEEPS CROSSING THESE SECTIONS OUT
 for run in 1 2; do
   cat "$B"/run${run}_*.fastq | seqkit seq --rna2dna \
     | minimap2 -ax splice -uf -k14 -t 4 "$REF" - 2> "$OUT/run${run}_minimap2.log" \
