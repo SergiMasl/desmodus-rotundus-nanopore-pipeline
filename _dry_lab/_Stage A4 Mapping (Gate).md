@@ -1,4 +1,4 @@
-#Lab Notebook Entry — 2026-11-28 — Stage A4: Mapping
+# Lab Notebook Entry — 2026-11-28 — Stage A4: Mapping
 
 ## 4.1 Goal
 
@@ -196,7 +196,7 @@ ls -lh igv_*
 - No issues were found in this stage, which is a respite from Stage 3
 - It appears that TAP2 gene, alongside crucial IGG superfamily genes, are located on chromosome 11 of Desmodus rotundus
 - After observing with Interactive Genome Viewer, results were double-checked on NCBI's genome visualizer
-- SOD2 also appears to be quite close to the TAP1 and TAP2 genes. Mutations in SOD2 can result in a decreased ability to reduce superoxide damage
+- SOD2 also appears to be quite close to the TAP1 and TAP2 genes. Mutations in SOD2 can result in a decreased ability to reduce superoxide damage (in humans)
 - Diaemus genes have a total mapping of 96% to its close Desmodus cousin
 
 
