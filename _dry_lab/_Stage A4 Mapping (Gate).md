@@ -30,7 +30,7 @@ set -eo pipefail
 
 module load seqkit minimap2 samtools 2>/dev/null || true
 
-REF=~/batspleen/d_rotundus_ref/GCF_022682495.2_HLdesRot8A.1_genomic.fna
+REF=~ /batspleen/d_rotundus_ref/GCF_022682495.2_HLdesRot8A.1_genomic.fna #REMOVE SPACE FROM THE TILDE. MARKDOWN KEEPS CROSSING THIS SECTION OUT. 
 B=~/batspleen/gate2_run/fastq_by_bin
 OUT=~/batspleen/gate4_run
 
