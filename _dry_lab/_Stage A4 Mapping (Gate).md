@@ -33,7 +33,9 @@ module load seqkit minimap2 samtools 2>/dev/null || true
 REF=~ /batspleen/d_rotundus_ref/GCF_022682495.2_HLdesRot8A.1_genomic.fna 
 B=~ /batspleen/gate2_run/fastq_by_bin
 OUT=~ /batspleen/gate4_run
+
 #REMOVE SPACE FROM THE TILDE FOR A WORKING SCRIPT. MARKDOWN KEEPS CROSSING THESE SECTIONS OUT
+
 for run in 1 2; do
   cat "$B"/run${run}_*.fastq | seqkit seq --rna2dna \
     | minimap2 -ax splice -uf -k14 -t 4 "$REF" - 2> "$OUT/run${run}_minimap2.log" \
@@ -57,39 +59,69 @@ cat run2.flagstat.txt
 ### Results Run 1:
 
 1149148 + 0 in total (QC-passed reads + QC-failed reads)
+
 799535 + 0 primary
+
 346833 + 0 secondary
+
 2780 + 0 supplementary
+
 0 + 0 duplicates
+
 0 + 0 primary duplicates
+
 1102305 + 0 mapped (95.92% : N/A)
+
 752692 + 0 primary mapped (94.14% : N/A)
+
 0 + 0 paired in sequencing
+
 0 + 0 read1
+
 0 + 0 read2
+
 0 + 0 properly paired (N/A : N/A)
+
 0 + 0 with itself and mate mapped
+
 0 + 0 singletons (N/A : N/A)
+
 0 + 0 with mate mapped to a different chr
+
 0 + 0 with mate mapped to a different chr (mapQ>=5)
 
 ### Results Run 2:
 
 72701 + 0 in total (QC-passed reads + QC-failed reads)
+
 50482 + 0 primary
+
 21989 + 0 secondary
+
 230 + 0 supplementary
+
 0 + 0 duplicates
+
 0 + 0 primary duplicates
+
 69836 + 0 mapped (96.06% : N/A)
+
 47617 + 0 primary mapped (94.32% : N/A)
+
 0 + 0 paired in sequencing
+
 0 + 0 read1
+
 0 + 0 read2
+
 0 + 0 properly paired (N/A : N/A)
+
 0 + 0 with itself and mate mapped
+
 0 + 0 singletons (N/A : N/A)
+
 0 + 0 with mate mapped to a different chr
+
 0 + 0 with mate mapped to a different chr (mapQ>=5)
 
 
