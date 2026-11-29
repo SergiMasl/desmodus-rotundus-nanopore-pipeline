@@ -216,7 +216,7 @@ ls -lh igv_*
 
 ## 4.9 Next Steps:
 
-Try to fix Stage B1, remove superfamily MHC (presented by a different group) from the immunoglobulin constant region family? Worth mentioning in the presentation
-Work on Stage 5 and answer the question: Are we recovering full-length transcripts? 
-Extra Credit only if time allows. 
-Make a comprehensive list of citations.
+- Try to fix Stage B1, remove superfamily MHC (presented by a different group) from the immunoglobulin constant region family? Worth mentioning in the presentation
+- Work on Stage 5 and answer the question: Are we recovering full-length transcripts? 
+- Extra Credit only if time allows. 
+- Make a comprehensive list of citations.
