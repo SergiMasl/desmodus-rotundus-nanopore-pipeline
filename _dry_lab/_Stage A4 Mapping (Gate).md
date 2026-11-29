@@ -23,18 +23,22 @@ the elusive white-winged vampire bat (Diaemus youngi). It is also the reference 
 
 ### Getting started: Use minimap2 for alignment, then convert, sort, and index with samtools. 
 
-cd ~/batspleen/gate4_run #Or your working directory
+cd ~/batspleen/gate4_run # Or your working directory
 cat > map_genome.sh << 'EOF'
 #!/usr/bin/env bash
 set -eo pipefail
+
 module load seqkit minimap2 samtools 2>/dev/null || true
-REF=~/batspleen/d_rotundus_ref/GCF_022682495.2_HLdesRot8A.1_genomic.fna #GCF_022682495.2 #where the Desmodus rotundus reference is stored. 
-B=~/batspleen/gate2_run/fastq_by_bin #where binning info is stored 
-OUT=~/batspleen/gate4_run #where you want the output file to be
+
+REF=~/batspleen/d_rotundus_ref/GCF_022682495.2_HLdesRot8A.1_genomic.fna
+B=~/batspleen/gate2_run/fastq_by_bin
+OUT=~/batspleen/gate4_run
+
 for run in 1 2; do
   cat "$B"/run${run}_*.fastq | seqkit seq --rna2dna \
     | minimap2 -ax splice -uf -k14 -t 4 "$REF" - 2> "$OUT/run${run}_minimap2.log" \
     | samtools sort -@ 4 -m 1G -o "$OUT/run${run}.sorted.bam"
+
   samtools index "$OUT/run${run}.sorted.bam"
   samtools flagstat "$OUT/run${run}.sorted.bam" > "$OUT/run${run}.flagstat.txt"
 done
