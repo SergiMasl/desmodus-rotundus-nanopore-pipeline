@@ -1,0 +1,114 @@
+Check for any broken .bam files:
+samtools quickcheck -v run1.sorted.bam && echo "OK"
+OK
+samtools quickcheck -v run2.sorted.bam && echo "OK"
+OK
+All files are safe without failure.
+
+ls -l on .bam and .bai files:
+.bam files:
+ls -l run1.sorted.bam
+-rw-r--r-- 1 escott60 escott60 731940057 Nov 29 01:24 run1.sorted.bam
+ls -l run2.sorted.bam
+-rw-r--r-- 1 escott60 escott60 52837526 Nov 29 01:26 run2.sorted.bam
+.bam file sizes are 731,940,057 bytes and 52,837,526 bytes, respectively.
+
+.bai files:
+ls -l run1.sorted.bam.bai
+-rw-r--r-- 1 escott60 escott60 1371032 Nov 29 01:24 run1.sorted.bam.bai
+ls -l run2.sorted.bam.bai
+-rw-r--r-- 1 escott60 escott60 1129184 Nov 29 01:26 run2.sorted.bam.bai
+.bai file sizes are 1,371,032 bytes and 1,129,184 bytes, respectively.
+
+Samtools Viewing:
+Run 1:
+samtools view -H run1.sorted.bam | head -n 20
+@HD     VN:1.6  SO:coordinate
+@SQ     SN:NC_071387.1  LN:212258161
+@SQ     SN:NC_071388.1  LN:209359414
+@SQ     SN:NC_071389.1  LN:202130148
+@SQ     SN:NC_071390.1  LN:181626575
+@SQ     SN:NC_071391.1  LN:167477801
+@SQ     SN:NC_071392.1  LN:160127860
+@SQ     SN:NC_071393.1  LN:137417582
+@SQ     SN:NC_071394.1  LN:135455878
+@SQ     SN:NC_071395.1  LN:113953836
+@SQ     SN:NC_071396.1  LN:113614289
+@SQ     SN:NC_071397.1  LN:103297143
+@SQ     SN:NC_071398.1  LN:101878074
+@SQ     SN:NC_071399.1  LN:94777251
+@SQ     SN:NC_071400.1  LN:101544622
+@SQ     SN:NC_092332.1  LN:6231549
+@SQ     SN:NW_026527153.1       LN:267137
+@SQ     SN:NW_026527154.1       LN:263414
+@SQ     SN:NW_026527155.1       LN:261350
+@SQ     SN:NW_026527156.1       LN:260047
+
+Run 2:
+samtools view -H run2.sorted.bam | head -n 20
+@HD     VN:1.6  SO:coordinate
+@SQ     SN:NC_071387.1  LN:212258161
+@SQ     SN:NC_071388.1  LN:209359414
+@SQ     SN:NC_071389.1  LN:202130148
+@SQ     SN:NC_071390.1  LN:181626575
+@SQ     SN:NC_071391.1  LN:167477801
+@SQ     SN:NC_071392.1  LN:160127860
+@SQ     SN:NC_071393.1  LN:137417582
+@SQ     SN:NC_071394.1  LN:135455878
+@SQ     SN:NC_071395.1  LN:113953836
+@SQ     SN:NC_071396.1  LN:113614289
+@SQ     SN:NC_071397.1  LN:103297143
+@SQ     SN:NC_071398.1  LN:101878074
+@SQ     SN:NC_071399.1  LN:94777251
+@SQ     SN:NC_071400.1  LN:101544622
+@SQ     SN:NC_092332.1  LN:6231549
+@SQ     SN:NW_026527153.1       LN:267137
+@SQ     SN:NW_026527154.1       LN:263414
+@SQ     SN:NW_026527155.1       LN:261350
+@SQ     SN:NW_026527156.1       LN:260047
+
+Samtools Flagstat
+
+Run 1:
+1149148 + 0 in total (QC-passed reads + QC-failed reads)
+799535 + 0 primary
+346833 + 0 secondary
+2780 + 0 supplementary
+0 + 0 duplicates
+0 + 0 primary duplicates
+1102305 + 0 mapped (95.92% : N/A)
+752692 + 0 primary mapped (94.14% : N/A)
+0 + 0 paired in sequencing
+0 + 0 read1
+0 + 0 read2
+0 + 0 properly paired (N/A : N/A)
+0 + 0 with itself and mate mapped
+0 + 0 singletons (N/A : N/A)
+0 + 0 with mate mapped to a different chr
+0 + 0 with mate mapped to a different chr (mapQ>=5)
+
+Run 2:
+72701 + 0 in total (QC-passed reads + QC-failed reads)
+50482 + 0 primary
+21989 + 0 secondary
+230 + 0 supplementary
+0 + 0 duplicates
+0 + 0 primary duplicates
+69836 + 0 mapped (96.06% : N/A)
+47617 + 0 primary mapped (94.32% : N/A)
+0 + 0 paired in sequencing
+0 + 0 read1
+0 + 0 read2
+0 + 0 properly paired (N/A : N/A)
+0 + 0 with itself and mate mapped
+0 + 0 singletons (N/A : N/A)
+0 + 0 with mate mapped to a different chr
+0 + 0 with mate mapped to a different chr (mapQ>=5)
+
+Primary and Total Counts:
+Run 1:
+1,149,148 Primary Reads (95.92%)
+799,535 Primary Reads (94.14%)
+Run 2:
+72,701 Primary Reads (96.06%)
+50,482 Primary Reads (94.32%)
