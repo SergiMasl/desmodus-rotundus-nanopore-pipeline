@@ -6,6 +6,19 @@
 We found the molecule to be hemoglobin subunit beta, or HBB. Lesser similarities were found among different sequences of hemoglobin subunit alpha, albeit still at a near
 90% coverage. The runs for Run 1 and Run 2 had the following results, matching with HBB on NCBI:
 
+### Sample Data:
+
+| Species Name         | Accession             | Percent Identity(%)  | Coverage(%)          | E-Value              | Max Score            | Molecule Name                |
+| -------------------- | --------------------- |--------------------- |--------------------- |--------------------- |--------------------- |------------------------------|
+| Desmodus rotundus    | XM_024574662.3        | 95.32                | 99                   | 0.0                  | 941                  | Hemoglobin Subunit Beta      |
+| Phyllostomus hastatus| XM_045839476.1        | 94.15                | 99                   | 0.0                  | 902                  | Hemoglobin Subunit Beta      |
+| Artibeus jamaicensis | XM_037154031.2        | 93.96                | 99                   | 0.0                  | 893                  | Hemoglobin Subunit Beta      |
+| Phyllostomus discolor| XM_028515665.2        | 93.65                | 99                   | 0.0                  | 885                  | Hemoglobin Subunit Beta      |
+| Sturnira hondurensis | XM_037040040.1        | 93.74                | 98                   | 0.0                  | 878                  | Hemoglobin Subunit Beta      |
+
+*The sample data returns the same top 5 results as Run 1.*
+
+
 ### Run 1 Top 5 Results:
 
 | Species Name         | Accession             | Percent Identity(%)  | Coverage(%)          | E-Value              | Max Score            | Molecule Name                |
@@ -38,6 +51,18 @@ frequent updating.
 
 
 ## 2. Quantification: Share of Reads and Share of Bases:
+
+### Sample Info:
+
+| Sample Run | Species Name           | Accession      | Mapped Reads | Mapped Bases | % Passed Reads | % Passed Bases | Molecule Name                           |
+| ---------- | ---------------------- | -------------- | ------------ | ------------ | -------------- | -------------- | --------------------------------------- |
+| Sample     | *Desmodus rotundus*    | XM_024574664.3 | 7            | 4,122        | 23.333         | 24.036         | Hemoglobin Subunit Beta (LOC112317580)  |
+| Sample     | *Desmodus rotundus*    | XM_024574662.3 | 8            | 4,849        | 26.667         | 28.276         | Hemoglobin Subunit Beta (LOC112317579)  |
+| Sample     | *Artibeus jamaicensis* | XM_037157363.2 | 12           | 6,583        | 40.000         | 38.387         | Hemoglobin Subunit Alpha (LOC119058257) |
+| Sample     | **All globin (Total)** | —              | **27**       | **15,554**   | **90.000**     | **90.699**     | **Beta + Alpha**                        |
+
+*The sample has a much higher percentage of passed reads and passed bases compared to the actual run data.*
+
 
 ### Run 1 Share of Reads and Bases:
 
