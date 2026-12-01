@@ -172,9 +172,9 @@ Example Tabling Command for Run 1's Spike analysis:
 #!/usr/bin/env bash
 set -eo pipefail
 module load seqkit minimap2 samtools 2>/dev/null || true
-B=~/batspleen/gate2_run/fastq_by_bin
-REF=~/batspleen/gate3_run/spike_analysis/reference.fasta
-OUT=~/batspleen/gate3_run/bins_quantification.tsv
+B=~ /batspleen/gate2_run/fastq_by_bin #remove spaces from tildes or else they get marked out in .md formats
+REF=~ /batspleen/gate3_run/spike_analysis/reference.fasta
+OUT=~ /batspleen/gate3_run/bins_quantification.tsv
 printf "Run\tBin\tReads\tBases\tMapped_reads\tMapped_bases\n" > "$OUT"
 for run in 1 2; do
   for f in "$B"/run${run}_*.fastq; do
