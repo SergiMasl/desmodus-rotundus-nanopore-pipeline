@@ -55,8 +55,7 @@ blastn -query run2_blast_sample.fasta \
        -out run2_blast_results.tsv \
        -outfmt "6 qseqid sacc stitle pident length mismatch gapopen qstart qend sstart send evalue bitscore"
 
-
-### Results:
+Results:
 
 No results came back, will describe in error section.
 
@@ -273,5 +272,3 @@ grep -ci error spike_analysis/reference.fasta
 - Work on Stage 4
 - Consider how to navigate the B stages
 - **Try to avoid more HPC/BLAST server bugs as much as possible!!!**
-
-
