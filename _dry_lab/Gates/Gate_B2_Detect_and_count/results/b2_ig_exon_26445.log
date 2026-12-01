@@ -1,0 +1,23 @@
+samtools 1.19
+Python 3.11.7
+total mapped primary reads (CPM denominator): 752692
+reads in the family's span: assigned 8198, unassigned 8314, ambiguous 0
+
+gene_id         label  raw_reads  mapq0  CPM       unique_exon_bp  description
+LOC112322324    IGHG        5901      0   7839.86       1237      immunoglobulin gamma-1 heavy chain-like
+LOC139441055    IGLC6a      1253     29   1664.69        652      immunoglobulin lambda constant 6-like
+LOC112322323    IGHM         785      0   1042.92       1812      immunoglobulin heavy constant mu-like
+LOC112322327    IGHA         253      0    336.13       1178      Ig alpha-1 chain C region-like
+LOC112322321    IGHE           3      0      3.99       1605      immunoglobulin heavy constant epsilon-like
+LOC128780228    IGLC6b         3      0      3.99       2444      immunoglobulin lambda constant 6-like
+LOC112301931    IGLC1          0      0      0.00        887      immunoglobulin lambda constant 1-like
+
+DETECTED (raw_reads >= N):
+  >= 1   6 of 7 located genes
+  >= 5   4 of 7 located genes
+  >= 10  4 of 7 located genes
+  >= 20  4 of 7 located genes
+  >= 50  4 of 7 located genes
+
+TOP GENE: LOC112322324 (IGHG, immunoglobulin gamma-1 heavy chain-like)  raw 5901
+Wrote /users/smaslini/vamp/binf6350_001/results/b2_ig/run1_exon_counts.tsv
