@@ -1,6 +1,6 @@
 # Plan: Gate B1 — Define the family
 
-**Pair D · Family: MHC class I and class II**
+**PairC  · Family: Immunoglobulins: IGH, IGK, IGL constant regions**
 **Due:** Wed 25 Nov 2026 (B1 gate cleared)
 **Reference:** `GCF_022682495.2_HLdesRot8A.1_genomic.gtf` (_Desmodus rotundus_; our sample is _Diaemus youngi_)
 
